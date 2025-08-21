@@ -1,4 +1,6 @@
 langchain
+langchain-community
+ipykernel
 openai
 tiktoken
 faiss-cpu
@@ -7,3 +9,4 @@ pydantic
 python-dotenv
 fastapi
 uvicorn
+langchain-google-genai
